@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+    environment:
+      - JWT_SECRET_KEY=uI1L9GduHsY8-K-RuEMtjmCVoPLzlhGrfVq00TNSn6HCK_Z2SaPUmn6e4fSL6HNqIr_UbKgsXUbKezXiH6QVMA
+      - DATABASE_URL=sqlite:///./test.db

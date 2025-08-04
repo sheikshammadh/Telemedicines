@@ -1,0 +1,11 @@
+FastAPI
+SQLAlchemy
+psycopg2-binary
+pydantic
+python-jose
+uvicorn
+websockets
+alembic
+pytest
+httpx
+python-dotenv
